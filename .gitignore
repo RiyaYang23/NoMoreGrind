@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/*.db
+data/runtime_match.log
+
+.DS_Store
+Thumbs.db
